@@ -1,5 +1,7 @@
 # Human-in-the-Loop Approval Gate
 
+> **Part of [concord-agent-platform](https://github.com/Gaikarak/concord-agent-platform)**: this component is composed with eight others into one durable, approval-gated agent platform ([live demo](https://concord-agent-platform.onrender.com)).
+
 A workflow engine that pauses before risky actions, posts to Slack for approval, and resumes from the exact step, even days later, with a tamper-evident audit trail. Fail-closed throughout.
 
 ## Architecture
