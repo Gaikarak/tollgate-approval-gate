@@ -1,0 +1,21 @@
+# Recorded local test run
+# repo:     05-agent-approval-gate (working tree on top of commit b1b38f1)
+# date:     2026-12-22T05:30Z
+# python:   3.13.2 Windows 11
+# command:  python -m pytest -v 
+# the CI workflow re-runs this on every push (Python 3.11 and 3.12); see the badge in the README
+
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Python313\python.exe
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+tests/test_gate.py::test_pauses_before_risky_action_and_nothing_risky_ran PASSED [ 12%]
+tests/test_gate.py::test_resume_days_later_from_exact_step_in_new_process_state PASSED [ 25%]
+tests/test_gate.py::test_non_approver_rejected_and_audited_double_click_harmless PASSED [ 37%]
+tests/test_gate.py::test_rejection_stops_run PASSED                      [ 50%]
+tests/test_gate.py::test_expiry_fails_closed PASSED                      [ 62%]
+tests/test_gate.py::test_audit_tamper_detected PASSED                    [ 75%]
+tests/test_gate.py::test_slack_callback_signature_replay_and_flow PASSED [ 87%]
+tests/test_gate.py::test_hard_crash_between_steps_resumes PASSED         [100%]
+============================== 8 passed in 1.36s ==============================
