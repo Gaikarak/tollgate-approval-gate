@@ -52,3 +52,5 @@ pip install -r requirements.txt && python -m pytest -q
 
 - CI runs on every push and pull request on Python 3.11 and 3.12 (lint, format check, tests); the full test log is attached to each run. Status: the badge at the top of this page.
 - [Recorded local run](docs/proof/test-run.txt) with the environment header: 8 passed in 1.36s.
+
+<a href="https://github.com/Gaikarak"><img src="https://raw.githubusercontent.com/Gaikarak/relapse/main/docs/images/signature.svg" alt="Designed and developed by Ak" width="260"></a>
